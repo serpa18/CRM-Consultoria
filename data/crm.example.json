@@ -1,0 +1,152 @@
+{
+  "settings": {
+    "brandName": "Ares Consultoria Fitness",
+    "plans": [
+      {
+        "id": "mensal",
+        "name": "Mensal",
+        "days": 30,
+        "price": 250
+      },
+      {
+        "id": "trimestral",
+        "name": "Trimestral",
+        "days": 90,
+        "price": 660
+      },
+      {
+        "id": "semestral",
+        "name": "Semestral",
+        "days": 180,
+        "price": 1200
+      }
+    ],
+    "templates": {
+      "leadFollowup": "Olá {nome}! Tudo bem? Passando para saber se ficou alguma dúvida sobre a consultoria. Vamos dar o primeiro passo?",
+      "renewalReminder": "Olá {nome}! Tudo certo? Seu plano {plano} vence em {vencimento}. Quer já garantir sua renovação para manter a sequência sem pausa?",
+      "welcomeStudent": "Bem-vindo(a), {nome}! Seu plano {plano} já está ativo. Qualquer dúvida no início, pode me chamar aqui."
+    }
+  },
+  "leads": [
+    {
+      "id": "lead_demo_1",
+      "name": "Carla Oliveira",
+      "phone": "11988881111",
+      "source": "Instagram",
+      "goal": "Emagrecimento",
+      "planId": "trimestral",
+      "value": 660,
+      "stage": "conversa",
+      "nextFollowUp": "2026-12-27",
+      "notes": "Demonstrou interesse após ver resultados no Instagram.",
+      "history": [
+        {
+          "id": "his_demo_1",
+          "date": "2026-12-26T10:00:00-03:00",
+          "text": "Lead cadastrado na etapa Em Conversa",
+          "by": "Admin Demo"
+        }
+      ],
+      "createdAt": "2026-12-26T10:00:00-03:00",
+      "updatedAt": "2026-12-26T10:00:00-03:00"
+    },
+    {
+      "id": "lead_demo_2",
+      "name": "Rafael Santos",
+      "phone": "11988882222",
+      "source": "Indicação",
+      "goal": "Hipertrofia",
+      "planId": "mensal",
+      "value": 250,
+      "stage": "proposta",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Proposta enviada com detalhes do acompanhamento mensal.",
+      "history": [
+        {
+          "id": "his_demo_2",
+          "date": "2026-12-25T15:30:00-03:00",
+          "text": "Proposta enviada pelo WhatsApp",
+          "by": "Admin Demo"
+        }
+      ],
+      "createdAt": "2026-12-25T14:00:00-03:00",
+      "updatedAt": "2026-12-25T15:30:00-03:00"
+    }
+  ],
+  "students": [
+    {
+      "id": "stu_demo_1",
+      "name": "Mariana Costa",
+      "phone": "11977771111",
+      "goal": "Definição muscular",
+      "planId": "trimestral",
+      "planName": "Trimestral",
+      "value": 660,
+      "startDate": "2026-10-01",
+      "endDate": "2026-12-30",
+      "status": "ativo",
+      "paymentStatus": "paid",
+      "notes": "Ótima adesão aos check-ins semanais.",
+      "history": [
+        {
+          "id": "his_stu_1",
+          "date": "2026-10-01T09:00:00-03:00",
+          "text": "Aluno cadastrado · Plano Trimestral (R$ 660,00)",
+          "by": "Admin Demo"
+        }
+      ],
+      "createdAt": "2026-10-01T09:00:00-03:00",
+      "updatedAt": "2026-10-01T09:00:00-03:00"
+    },
+    {
+      "id": "stu_demo_2",
+      "name": "Bruno Almeida",
+      "phone": "11977772222",
+      "goal": "Hipertrofia",
+      "planId": "semestral",
+      "planName": "Semestral",
+      "value": 1200,
+      "startDate": "2026-12-01",
+      "endDate": "2027-05-30",
+      "status": "ativo",
+      "paymentStatus": "paid",
+      "notes": "Treina 5x por semana no período da manhã.",
+      "history": [
+        {
+          "id": "his_stu_2",
+          "date": "2026-12-01T08:00:00-03:00",
+          "text": "Aluno cadastrado · Plano Semestral (R$ 1.200,00)",
+          "by": "Admin Demo"
+        }
+      ],
+      "createdAt": "2026-12-01T08:00:00-03:00",
+      "updatedAt": "2026-12-01T08:00:00-03:00"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_demo_1",
+      "studentId": "stu_demo_2",
+      "studentName": "Bruno Almeida",
+      "planId": "semestral",
+      "planName": "Semestral",
+      "value": 1200,
+      "date": "2026-12-01",
+      "type": "novo",
+      "status": "paid",
+      "createdAt": "2026-12-01T08:00:00-03:00"
+    },
+    {
+      "id": "pay_demo_2",
+      "studentId": "stu_demo_1",
+      "studentName": "Mariana Costa",
+      "planId": "trimestral",
+      "planName": "Trimestral",
+      "value": 660,
+      "date": "2026-10-01",
+      "type": "novo",
+      "status": "paid",
+      "createdAt": "2026-10-01T09:00:00-03:00"
+    }
+  ]
+}

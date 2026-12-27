@@ -1,0 +1,11 @@
+[
+  {
+    "id": "usr_demo_admin",
+    "name": "Admin Demo",
+    "phone": "11999990001",
+    "role": "admin",
+    "active": true,
+    "password_hash": "sha256:demo000011112222:f08715cf69506cd6c610e2aa9bce4df7f2f633e5c898a20f5b507833fe9192da",
+    "createdAt": "2026-01-01T09:00:00-03:00"
+  }
+]

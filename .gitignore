@@ -1,0 +1,5 @@
+.DS_Store
+data/admins.json
+data/crm.json
+*.log
+*.zip
