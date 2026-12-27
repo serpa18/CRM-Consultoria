@@ -7,7 +7,24 @@
 
 CRM web leve, responsivo e sem dependências de build ou banco de dados externo, desenvolvido para **consultorias fitness e treinadores online** acompanharem leads comerciais, alunos ativos, vencimentos, renovações e faturamento em um único lugar.
 
-![Prévia do Ares CRM (Desktop)](docs/preview-desktop.png)
+![Dashboard Hoje do Ares CRM](docs/preview-dashboard.png)
+
+---
+
+## Capturas de tela
+
+| Funil de Vendas (Kanban) | Alunos Ativos & Renovações |
+| :---: | :---: |
+| ![Funil Kanban](docs/preview-funil.png) | ![Alunos Ativos](docs/preview-alunos.png) |
+
+| Financeiro & MRR | Tela de Login |
+| :---: | :---: |
+| ![Financeiro](docs/preview-financeiro.png) | ![Login do CRM](docs/preview-login.png) |
+
+<p align="center">
+  <strong>Versão Mobile (390px)</strong><br><br>
+  <img src="docs/preview-mobile.png" alt="Ares CRM no celular" width="320">
+</p>
 
 ---
 
@@ -59,7 +76,12 @@ ares-crm/
 │   ├── admins.example.json # Exemplo de conta administradora demo
 │   └── crm.example.json    # Planos, templates e dados fictícios para demonstração
 └── docs/
-    └── preview-desktop.png # Captura de tela do painel
+    ├── preview-dashboard.png   # Resumo diário (Hoje)
+    ├── preview-funil.png       # Funil Kanban de leads
+    ├── preview-alunos.png      # Tabela de alunos e renovações
+    ├── preview-financeiro.png  # Métricas financeiras e MRR
+    ├── preview-login.png       # Tela de login restrita
+    └── preview-mobile.png      # Visualização responsiva mobile
 ```
 
 ---
